@@ -1,0 +1,13 @@
+# IDE
+.idea/
+*.iml
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS
+.DS_Store
